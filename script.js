@@ -7,6 +7,22 @@ function externalPaperUrl(url) {
 
 const publications = [
   {
+    "id": "2027-integration-of-natural-enemies-refugia-plants-and-pathogen-infection-in-pest-management",
+    "title": "Integration of Natural Enemies, Refugia Plants, and Pathogen Infection in Pest Management: Analysis of a Fractional-Order Eco-Epidemiological Model",
+    "authors": "M. Luthfi, A. Suryanto, I. Darti, F.A. Abdullah, and H. Susanto",
+    "year": 2027,
+    "type": "article",
+    "venue": "Science and Technology Indonesia 12, 178–197 (2027)",
+    "links": [
+      {
+        "label": "PDF",
+        "url": "papers/sti-template.pdf",
+        "kind": "pdf"
+      }
+    ],
+    "citation": "M. Luthfi, A. Suryanto, I. Darti, F.A. Abdullah, and H. Susanto. Integration of Natural Enemies, Refugia Plants, and Pathogen Infection in Pest Management: Analysis of a Fractional-Order Eco-Epidemiological Model. Science and Technology Indonesia 12, 178–197 (2027)"
+  },
+  {
     "id": "2027-ecological-mechanisms-and-bifurcation-dynamics-in-a-mathematical-model-of-african-wild-dogs",
     "title": "Ecological mechanisms and bifurcation dynamics in a mathematical model of African wild dogs",
     "authors": "L. Owen, H. Fahlena, H. Susanto, R. Kusdiantara, G. Putra, and E. Soewono",
